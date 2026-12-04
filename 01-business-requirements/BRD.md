@@ -104,3 +104,29 @@ The project aims to achieve the following business objectives:
 - More reliable HCP/HCO segmentation.
 - Improved decision-making for commercial planning.
 
+## 6. Stakeholders and Responsibilities
+
+| Stakeholder | Responsibility |
+|---|---|
+| Commercial Operations | Defines business needs and reporting expectations. |
+| Sales and Marketing | Provides product performance and market analysis requirements. |
+| Market Research | Defines market segments, competitive products and market definitions. |
+| Data Management | Maintains product, HCP and HCO reference data quality. |
+| Data Engineering | Designs and implements data ingestion and transformation pipelines. |
+| Business Intelligence | Develops dashboards and reporting solutions. |
+| Business Analyst | Elicits requirements, documents business rules, coordinates stakeholders and validates deliverables. |
+| QA / Testing Team | Executes SIT, supports UAT and tracks defects. |
+| Project Manager | Manages schedule, risks, dependencies and delivery governance. |
+
+### 6.1 Business Analyst Responsibilities
+
+The Business Analyst will:
+
+- Conduct stakeholder interviews and requirements workshops.
+- Document business, functional and non-functional requirements.
+- Analyze current-state processes and define future-state requirements.
+- Prepare source-to-target mapping specifications.
+- Document business rules and KPI definitions.
+- Coordinate requirement traceability and change management.
+- Support SIT, UAT, defect triage and business sign-off.
+
