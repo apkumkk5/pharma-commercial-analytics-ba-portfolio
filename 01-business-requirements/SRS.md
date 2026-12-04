@@ -41,4 +41,4 @@ The proposed solution will support ingestion, validation, transformation and rep
 - Source Data Dictionaries
 - Approved IQVIA Data Specifications
 
-*Portfolio exercise: This is an illustrative SRS, not an approved production-system specification.*
+
