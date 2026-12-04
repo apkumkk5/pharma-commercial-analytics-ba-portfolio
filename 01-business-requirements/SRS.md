@@ -41,4 +41,40 @@ The proposed solution will support ingestion, validation, transformation and rep
 - Source Data Dictionaries
 - Approved IQVIA Data Specifications
 
+## 2. System Architecture
+
+### 2.1 High-Level Architecture
+
+The proposed solution will follow a layered data architecture.
+
+| Layer | Component | Responsibility |
+|---|---|---|
+| Source | IQVIA NSP, Xponent, NPA | Provides syndicated commercial data. |
+| Source | IQVIA OneKey | Provides HCP/HCO reference data. |
+| Ingestion | Batch / API interfaces | Receives and loads approved source data. |
+| Raw | Data Lake / Landing Zone | Stores source data in its received format. |
+| Standardized | Transformation Layer | Standardizes identifiers, formats and structures. |
+| Curated | Commercial Data Warehouse | Stores validated, business-ready data. |
+| Reporting | Power BI | Presents commercial KPIs and dashboards. |
+
+### 2.2 Data Flow
+
+1. Receive approved source datasets.
+2. Validate file structure and mandatory fields.
+3. Load source data into the raw layer.
+4. Apply product, customer and business-rule transformations.
+5. Perform data quality checks and reconciliation.
+6. Publish validated data to the curated layer.
+7. Make approved datasets available for Power BI reporting.
+
+### 2.3 Architecture Requirements
+
+| ID | Requirement |
+|---|---|
+| SYS-001 | The system shall maintain separate raw, standardized and curated data layers. |
+| SYS-002 | The system shall retain source identifiers for data traceability. |
+| SYS-003 | The system shall record ingestion dates and processing status. |
+| SYS-004 | The system shall prevent unvalidated data from being published as approved reporting data. |
+| SYS-005 | The system shall support repeatable data processing and reconciliation. |
+
 
