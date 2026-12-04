@@ -58,7 +58,43 @@ The project aims to achieve the following business objectives:
 | SC-05 | Critical UAT scenarios passed | 100% |
 | SC-06 | Business stakeholder sign-off | Required |
 
-*Targets are illustrative project acceptance criteria and must be agreed with business stakeholders.*
+## 5. Project Scope
+
+### 5.1 In Scope
+
+- IQVIA syndicated data integration requirements (NSP, Xponent and NPA).
+- HCP/HCO reference data analysis using OneKey.
+- Product hierarchy and NDC mapping.
+- Customer hierarchy and affiliation mapping.
+- TRx, NRx, NBRx and market-share business definitions.
+- Source-to-target data mapping.
+- Data quality profiling and reconciliation.
+- SQL-based validation requirements.
+- Power BI commercial reporting requirements.
+- SIT, UAT and business sign-off.
+
+### 5.2 Out of Scope
+
+- Patient-level clinical records.
+- Clinical trial data management.
+- Drug discovery and research activities.
+- Actual production deployment.
+- Changes to external IQVIA source systems.
+
+### 5.3 Assumptions
+
+- Required syndicated datasets are licensed and accessible.
+- Business stakeholders will provide approved KPI definitions.
+- Product and customer reference data will be available.
+- Data engineering teams will support integration activities.
+
+### 5.4 Dependencies
+
+- IQVIA data availability and refresh schedules.
+- OneKey reference data availability.
+- Data warehouse access.
+- Business approval of product and market definitions.
+- BI team availability for dashboard development.
 
 ## 5. Business Value
 
