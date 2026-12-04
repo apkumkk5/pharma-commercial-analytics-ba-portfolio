@@ -95,4 +95,3 @@ The solution will support the following functional areas:
 
 Each functional requirement must have corresponding test scenarios, expected results and business approval evidence.
 
-*Portfolio exercise: Requirements and workflows are illustrative and require stakeholder validation before production use.*
