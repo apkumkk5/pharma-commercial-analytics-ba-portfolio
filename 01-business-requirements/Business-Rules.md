@@ -36,8 +36,6 @@
 | BRULE-009 | Competitor products must belong to an approved competitive product basket. |
 | BRULE-010 | Market definitions must specify therapeutic category, geography and reporting period. |
 
-Illustrative calculation:
-
 Market Share (%) = (Product TRx / Total Market TRx) × 100
 
 ## 4. HCP and HCO Rules
@@ -70,4 +68,3 @@ All business rules must have:
 - Approval status.
 - Traceability to relevant requirements and test cases.
 
-*Portfolio exercise: These are illustrative rules. Production implementation requires business and data-provider validation.*
