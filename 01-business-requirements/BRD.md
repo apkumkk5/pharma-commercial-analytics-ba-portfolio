@@ -129,4 +129,35 @@ The Business Analyst will:
 - Document business rules and KPI definitions.
 - Coordinate requirement traceability and change management.
 - Support SIT, UAT, defect triage and business sign-off.
+## 7. Business Requirements Register
 
+| Requirement ID | Business Requirement | Priority |
+|---|---|---|
+| BR-001 | The solution shall consolidate relevant pharmaceutical commercial datasets for analytics. | Must Have |
+| BR-002 | The solution shall standardize product, brand, molecule and NDC hierarchies. | Must Have |
+| BR-003 | The solution shall support HCP and HCO identification using OneKey reference data. | Must Have |
+| BR-004 | The solution shall establish standardized TRx, NRx and NBRx definitions. | Must Have |
+| BR-005 | The solution shall support market share and competitive product analysis. | Must Have |
+| BR-006 | The solution shall identify missing, duplicate and inconsistent records. | Must Have |
+| BR-007 | The solution shall support source-to-target reconciliation and validation. | Must Have |
+| BR-008 | The solution shall provide commercial performance dashboards. | Must Have |
+| BR-009 | The solution shall support territory and HCP segmentation analysis. | Should Have |
+| BR-010 | The solution shall provide historical trend analysis across reporting periods. | Should Have |
+
+## 8. Requirement Prioritization
+
+The MoSCoW prioritization method will be used:
+
+- **Must Have:** Essential for the solution to meet its core business objectives.
+- **Should Have:** Important, but the solution can operate without it initially.
+- **Could Have:** Valuable enhancement if time and resources permit.
+- **Won't Have:** Explicitly excluded from the current delivery scope.
+
+## 9. Business Approval
+
+| Approval Role | Name | Status |
+|---|---|---|
+| Commercial Business Owner | Vinod Khanna | Pending |
+| Data Management Lead | Jahnavi Das | Pending |
+| IT / Data Engineering Lead | Tarak Mehta | Pending |
+| Project Sponsor | Brian Adams | Pending |
