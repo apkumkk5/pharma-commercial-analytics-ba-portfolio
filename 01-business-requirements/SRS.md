@@ -106,35 +106,60 @@ The proposed solution will follow a layered data architecture.
 - Missing mandatory fields shall be reported.
 - Failed ingestion activities shall be logged.
 - Corrected files shall be reprocessed after validation.
-
+ 
 ### 3.4 API Integration Requirements
 
-The solution shall support REST-based APIs for secure exchange of approved commercial analytics data between application components and authorized consumers.
+The proposed solution shall support REST-based APIs for secure exchange of approved commercial analytics data between application components and authorized consumers.
 
 | ID | Requirement |
 |---|---|
 | API-001 | The system shall expose approved REST API endpoints for retrieving commercial product information. |
 | API-002 | The system shall support JSON request and response formats. |
 | API-003 | The system shall support HTTP methods such as GET and POST where applicable. |
-| API-004 | The system shall validate mandatory request parameters. |
+| API-004 | The system shall validate mandatory request parameters and request payloads. |
 | API-005 | The system shall implement approved authentication and authorization controls. |
 | API-006 | The system shall return appropriate HTTP status codes for successful and failed requests. |
-| API-007 | The system shall maintain API request and error logs. |
+| API-007 | The system shall maintain API request, response-status and error logs without exposing sensitive information. |
 | API-008 | API specifications shall be documented using OpenAPI/Swagger. |
 | API-009 | API endpoints shall be tested using Postman before approval. |
-| API-010 | API responses shall be validated against expected data and business rules. |
+| API-010 | API responses shall be validated against expected data structures and approved business rules. |
 
-### 3.5 API Documentation and Testing
+### 3.5 API Documentation Requirements
 
-The API documentation shall include:
+Each API specification shall document:
 
-- API purpose and endpoint URL.
-- HTTP method and request parameters.
-- Headers and authentication requirements.
+- API name and business purpose.
+- Base URL and endpoint path.
+- HTTP method (GET, POST, PUT or DELETE, as applicable).
+- Request headers and authentication requirements.
+- Path parameters and query parameters.
 - Request body and JSON schema, where applicable.
-- Expected response structure.
-- HTTP status codes and error messages.
-- Positive and negative test scenarios.
-- Actual results and defect references.
+- Expected response structure and data types.
+- HTTP status codes and error response formats.
+- API version and relevant dependencies.
+
+### 3.6 API Testing Requirements
+
+API testing shall cover:
+
+| Test ID | Scenario | Expected Result |
+|---|---|---|
+| API-TC-001 | Submit a valid GET request | HTTP 200 and expected response data. |
+| API-TC-002 | Request a product that does not exist | HTTP 404. |
+| API-TC-003 | Submit an invalid parameter | HTTP 400. |
+| API-TC-004 | Submit a request without valid authentication | HTTP 401 or 403, as applicable. |
+| API-TC-005 | Validate JSON response structure | Response matches the approved schema. |
+| API-TC-006 | Compare API metrics with curated warehouse data | Values reconcile within approved tolerances. |
+
+### 3.7 API Error Handling
+
+- Invalid requests shall return meaningful error responses.
+- Unauthorized requests shall be rejected.
+- Unexpected server errors shall be logged.
+- Error responses shall not expose credentials or sensitive information.
+- Failed test scenarios shall be documented and tracked as defects.
+
+
+
 
 
