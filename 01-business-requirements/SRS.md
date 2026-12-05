@@ -107,3 +107,34 @@ The proposed solution will follow a layered data architecture.
 - Failed ingestion activities shall be logged.
 - Corrected files shall be reprocessed after validation.
 
+### 3.4 API Integration Requirements
+
+The solution shall support REST-based APIs for secure exchange of approved commercial analytics data between application components and authorized consumers.
+
+| ID | Requirement |
+|---|---|
+| API-001 | The system shall expose approved REST API endpoints for retrieving commercial product information. |
+| API-002 | The system shall support JSON request and response formats. |
+| API-003 | The system shall support HTTP methods such as GET and POST where applicable. |
+| API-004 | The system shall validate mandatory request parameters. |
+| API-005 | The system shall implement approved authentication and authorization controls. |
+| API-006 | The system shall return appropriate HTTP status codes for successful and failed requests. |
+| API-007 | The system shall maintain API request and error logs. |
+| API-008 | API specifications shall be documented using OpenAPI/Swagger. |
+| API-009 | API endpoints shall be tested using Postman before approval. |
+| API-010 | API responses shall be validated against expected data and business rules. |
+
+### 3.5 API Documentation and Testing
+
+The API documentation shall include:
+
+- API purpose and endpoint URL.
+- HTTP method and request parameters.
+- Headers and authentication requirements.
+- Request body and JSON schema, where applicable.
+- Expected response structure.
+- HTTP status codes and error messages.
+- Positive and negative test scenarios.
+- Actual results and defect references.
+
+
